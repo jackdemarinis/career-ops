@@ -32,6 +32,9 @@ for changes as you go, so it is noticeably slower to use.
 The server binds IPv4 loopback, so reach it as `localhost` or `127.0.0.1`;
 `http://[::1]:3000` has nothing listening on it.
 
+To share one Mac's career-ops with separate accounts behind a sign-in page, see
+[gateway/README.md](gateway/README.md).
+
 ## What works today
 
 - **Pipeline** — your tracker as a sortable, filterable table; status changes
