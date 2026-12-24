@@ -9,7 +9,13 @@ is unchanged.
 
 ## Set up
 
-From `web/`, after `npm run build`:
+Keep the checkout that serves the site outside `~/Documents`, `~/Desktop` and
+`~/Downloads`. macOS blocks background services from those folders until someone
+answers a prompt on the Mac's own screen. A separate clone, such as
+`~/career-ops-live`, also keeps the site up while you work in another checkout.
+
+Run `npm install` in the checkout's root, then from `web/`, after its own install
+and `npm run build`:
 
 ```bash
 node gateway/cli.mjs init --origin https://jobs.example.com
